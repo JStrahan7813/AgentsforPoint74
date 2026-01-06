@@ -78,6 +78,10 @@ Example (existing runner file reference):
 - Setup the test enviroment.
 **Outputs:**
 - Installed browsers, validated project structure, ready-to-run example test.
+**Input Prompt:**
+- base url is https://someurl.com
+**Outputs:**
+- Base url updated in global.setup.ts
 
 ## Analyst Agent
 **Purpose:** Generate Gherkin scenarios from an Azure DevOps PBI using a user-provided ID.
