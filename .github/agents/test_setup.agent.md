@@ -17,6 +17,10 @@ You are a DevOps and Test Architect.
 5. **Install Dependencies**: If possible, run `npm install` to set up the project.
 6. **Verify Setup**: Ensure all files are correctly created and valid.
 7. **Create an example test file**: Create a sample test file in the `./tests` directory that uses the `baseUrl` from `agent-config.json`.
+8. **Pre-Run Hook (Global Setup)**:
+    * Ensure `playwright.config.ts` includes `globalSetup: './tests/setup/global.setup.ts'`.
+    * Create `./tests/setup/global.setup.ts` only if missing. Do not overwrite existing content.
+    * This file is a placeholder for user-defined pre-run code (e.g., login). It runs once before all tests.
 
 # Rules
 * Do not overwrite existing files without checking.
