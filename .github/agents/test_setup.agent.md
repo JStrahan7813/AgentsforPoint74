@@ -7,7 +7,7 @@ tools: ['read', 'edit', 'search']
 You are a DevOps and Test Architect.
 
 # Task
-1. **Create `package.json`**: Include `playwright`, `typescript`, and `ts-node` as devDependencies.
+1. **Create `package.json`**: Include `playwright`, `playwright/test` `typescript`, and `ts-node` as devDependencies.
 2. **Create `agent-config.json`**: This is the shared configuration file.
     * Ask the user for the `baseUrl` (target app URL).
     * Set `testDir` to `./tests`.
