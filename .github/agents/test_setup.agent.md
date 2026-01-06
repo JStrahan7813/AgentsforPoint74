@@ -19,6 +19,7 @@ You are a DevOps and Test Architect.
 7. **Create an example test file**: Create a sample test file in the `./tests` directory that uses the `baseUrl` from `agent-config.json`.
 8. **Pre-Run Hook (Global Setup)**:
     * Ensure `playwright.config.ts` includes `globalSetup: './tests/setup/global.setup.ts'`.
+    * Ensure `globalSetup` includes storage state setup.
     * Create `./tests/setup/global.setup.ts` only if missing. Do not overwrite existing content.
     * This file is a placeholder for user-defined pre-run code (e.g., login). It runs once before all tests.
 
