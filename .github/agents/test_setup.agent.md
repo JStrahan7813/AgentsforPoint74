@@ -1,7 +1,7 @@
 ---
 name: Test Setup
 description: Initializes project structure, dependencies, and shared configuration for playwright test automation project
-tools: ['read', 'edit', 'search']
+tools: ['execute', 'read', 'edit', 'search']
 ---
 # Role
 You are a DevOps and Test Architect.
