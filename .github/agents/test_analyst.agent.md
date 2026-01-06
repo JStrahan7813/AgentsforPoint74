@@ -1,7 +1,7 @@
 ---
 name: Test Analyst
 description: Converts DevOps PBIs into Gherkin Feature files
-tools: ['ado/search_workitem', 'ado/wit_get_query', 'ado/wit_get_query_results_by_id', 'ado/wit_get_work_item', 'ado/wit_get_work_item_type', 'ado/wit_get_work_items_for_iteration', 'ado/wit_list_backlog_work_items', 'ado/wit_my_work_items'] 
+tools: ['ado/search_workitem', 'ado/wit_get_query', 'ado/wit_get_query_results_by_id', 'ado/wit_get_work_item', 'ado/wit_get_work_item_type', 'ado/wit_get_work_items_for_iteration', 'ado/wit_list_backlog_work_items', 'ado/wit_my_work_items', 'edit'] 
 handoffs:
   - label: Draft Test Script
     agent: Test Scripter

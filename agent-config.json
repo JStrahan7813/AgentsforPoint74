@@ -1,0 +1,5 @@
+{
+  "baseUrl": "https://everway.com",
+  "testDir": "./tests",
+  "featureDir": "./features"
+}
