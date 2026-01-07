@@ -1,5 +1,5 @@
 ---
-name: PactArchitect
+name: Pact Architect
 description: Creates Consumer and Provider contract tests using @pact-foundation/pact
 tools: ['execute', 'read', 'edit']
 ---
