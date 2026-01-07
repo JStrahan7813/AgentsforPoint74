@@ -19,6 +19,7 @@ You must respect the project configuration found in `agent-config.json`.
 1. **Read Configuration**: Open `agent-config.json` to get the `baseUrl`.
 2. **Read Feature**: Open the `.feature` file created by the Analyst.
 3. **Generate Code**: Write the `.spec.ts` file in `./tests/`.
+    * **Helper Functions**: Create functions for page elements and actions. in `./tests/helpers/<feature-name>.ts`.
     * **Import Config**: `import config from '../agent-config.json';`
     * **Use Config**: `await page.goto(config.baseUrl);`
     * **Selectors**: Since you cannot see the browser, use `// GUESS` for every selector.
