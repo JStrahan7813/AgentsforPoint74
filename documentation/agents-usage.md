@@ -32,15 +32,8 @@ Each agent can be run individually or chained in sequence.
 
 ## Prerequisites
 - Node.js (LTS) and npm installed.
-- Playwright installed and browsers set up.
 - Azure DevOps MCP installed and enabled.
 - Playwright MCP installed and enabled.
-
-Install Playwright (if not already):
-
-```powershell
-npx playwright install
-```
 
 MCP setup (required for agents):
 
@@ -50,15 +43,9 @@ MCP setup (required for agents):
 
 ## MCP Installation & Verification
 Ensure both MCPs are installed and enabled prior to running agents.
+You can install the MCPs from here
+https://github.com/mcp?utm_source=vscode-website&utm_campaign=mcp-registry-server-launch-2025
 
-Common test commands (validated in this repo):
-
-```powershell
-npm test
-npm run test:headed
-npx playwright test
-npx playwright test --headed
-```
 
 ## Running Agents
 Agents are defined under `.github/agents/*.md.agent.md`. You can run them via your configured agent runner or inside VS Code using Copilot Agents (depending on your setup).
