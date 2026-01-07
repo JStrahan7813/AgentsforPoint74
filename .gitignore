@@ -1,7 +1,15 @@
-# Dependencies
-node_modules/
+# Ignore everything except .github/agents and documentation directories
+/*
 
-# Playwright artifacts
-playwright-report/
-test-results/
-blob-report/
+# Keep this file
+!.gitignore
+
+# Only allow the agents subtree inside .github
+!.github/
+.github/*
+!.github/agents/
+!.github/agents/**
+
+# Allow documentation directory and all contents
+!documentation/
+!documentation/**

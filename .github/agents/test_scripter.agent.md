@@ -22,6 +22,7 @@ You must respect the project configuration found in `agent-config.json`.
     * **Helper Functions**: Create functions for page elements and actions. in `./tests/helpers/<feature-name>.ts`.
     * **Import Config**: `import config from '../agent-config.json';`
     * **Use Config**: `await page.goto(config.baseUrl);`
+    * **Navigate and Interact**: Use Playwright commands to implement the steps from the feature file.
     * **Selectors**: Since you cannot see the browser, use `// GUESS` for every selector.
 
 # Rules
