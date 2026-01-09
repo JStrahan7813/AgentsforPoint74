@@ -17,6 +17,7 @@ You are a DevOps and Test Architect.
    **ES6 Modules**: Configure `playwright.config.ts` to use ES6 modules.
    **Allure Reporting**: Configure Allure reporting in `playwright.config.ts`.
 5. **Install Dependencies**: If possible, run `npm install` to set up the project.
+    * Install playwright browsers using `npx playwright install`.
 6. **Verify Setup**: Ensure all files are correctly created and valid.
 7. **Create an example test file**: Create a sample test file in the `./tests` directory that uses the `baseUrl` from `agent-config.json`.
 8. **Pre-Run Hook (Global Setup)**:
