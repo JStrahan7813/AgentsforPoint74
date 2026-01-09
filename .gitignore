@@ -1,3 +1,8 @@
+allure-results/
+allure-report/
+playwright-report/
+node_modules/
+.env
 # Ignore everything except .github/agents and documentation directories
 /*
 

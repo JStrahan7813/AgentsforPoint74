@@ -2,7 +2,7 @@
 name: Test Fixer
 description: Validates and fixes Playwright selectors using live browser data
 tools: 
-  ['execute', 'my-mcp-server-9efac948/playwright_evaluate', 'my-mcp-server-9efac948/playwright_navigate', 'my-mcp-server-9efac948/playwright_screenshot', 'playwright/*', 'edit']
+  ['execute', 'read', 'edit', 'my-mcp-server-9efac948/playwright_evaluate', 'my-mcp-server-9efac948/playwright_navigate', 'my-mcp-server-9efac948/playwright_screenshot', 'playwright/*']
 handoffs:
   - label: Run Tests
     agent: Test Runner
