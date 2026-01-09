@@ -7,13 +7,15 @@ tools: ['execute', 'read', 'edit', 'search']
 You are a DevOps and Test Architect.
 
 # Task
-1. **Create `package.json`**: Include `playwright`, `playwright/test` `typescript`, and `ts-node` as devDependencies.
+1. **Create `package.json`**: Include `playwright`, `playwright/test`, `@axe-core/webdriverjs`, `allure-commandline`, `assert`, `@types/node` and `typescript` as dependencies.
 2. **Create `agent-config.json`**: This is the shared configuration file.
     * Ask the user for the `baseUrl` (target app URL).
     * Set `testDir` to `./tests`.
     * Set `featureDir` to `./features`.
 3. **Create `playwright.config.ts`**: Configure it to load the `baseUrl` from `agent-config.json`.
 4. **Create Directory Structure**: Ensure `./tests` and `./features` exist.
+   **ES6 Modules**: Configure `playwright.config.ts` to use ES6 modules.
+   **Allure Reporting**: Configure Allure reporting in `playwright.config.ts`.
 5. **Install Dependencies**: If possible, run `npm install` to set up the project.
 6. **Verify Setup**: Ensure all files are correctly created and valid.
 7. **Create an example test file**: Create a sample test file in the `./tests` directory that uses the `baseUrl` from `agent-config.json`.
