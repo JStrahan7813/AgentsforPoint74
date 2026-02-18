@@ -1,6 +1,6 @@
 # Test Setup (Playwright) — Skill README
 
-This Cursor **skill** sets up a full Playwright test automation environment in your project. The agent will create the config, folders, dependencies, an example test, and a project README.
+This CoPilot **agent** sets up a full Playwright test automation environment in your project. The agent will create the config, folders, dependencies, an example test, and a project README.
 
 ---
 
@@ -17,18 +17,21 @@ This Cursor **skill** sets up a full Playwright test automation environment in y
 
 ---
 
-## How to use it
+## 1. How to use it
 
-### 1. Trigger the skill
+-  ensure test_setup.agent.md file is copoed to .github/agents folder
+- select the agent from the coPIlot UI agent drop downlist. 
 
-In Cursor, ask in natural language. The agent will use this skill when you say things like:
+### 2. Trigger the agent
+
+In CoPilot, ask in natural language somethng like:
 
 - *"Create a Playwright test environment"*
 - *"Set up a playwright test environment"*
 - *"I need a Playwright test environment setup"*
 - *"Initialize Playwright tests"*
 
-### 2. Answer the questions
+### 3. Answer the questions
 
 The agent **will ask you** before creating anything:
 
@@ -40,7 +43,7 @@ The agent **will ask you** before creating anything:
 
 You can reply with specific paths and URL, or say **"use defaults"** (or **"defaults"**) for the first two and optionally give a base URL.
 
-### 3. Let the agent run
+### 4. Let the agent run
 
 After you answer, the agent will create all files, run `npm install` and `npx playwright install`, and optionally run a quick test to verify. You’ll get a summary of what was created and how to run tests.
 
@@ -60,19 +63,6 @@ After you answer, the agent will create all files, run `npm install` and `npx pl
 
 Folders: your chosen `testDir`, `featureDir`, and `{testDir}/setup`.
 
----
+## 5. Example test
 
-## Where this skill lives
-
-- **Project skill** (this repo): `.cursor/skills/test-setup/`  
-  Only available in this project.
-
-- **Personal skill** (all projects): Copy the whole `test-setup` folder to  
-  `%USERPROFILE%\.cursor\skills\test-setup\` (Windows) or `~/.cursor/skills/test-setup/` (Mac/Linux).  
-  Then you can ask for a Playwright test environment in any repo.
-
----
-
-## Full instructions (for the agent)
-
-The exact steps and rules the agent follows are in **[SKILL.md](SKILL.md)** in this folder. This README is for humans; SKILL.md is what Cursor uses to run the skill.
+- You should now be able to run the example playwright test. 
