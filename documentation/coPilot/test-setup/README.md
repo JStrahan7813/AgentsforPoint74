@@ -4,7 +4,7 @@ This CoPilot **agent** sets up a full Playwright test automation environment in 
 
 ---
 
-## What this skill does
+## What this agent does
 
 - Creates **package.json** with Playwright, TypeScript, Allure, axe-core, and related dependencies  
 - Creates **agent-config.json** with your chosen `baseUrl`, test folder, and feature folder  
@@ -19,7 +19,7 @@ This CoPilot **agent** sets up a full Playwright test automation environment in 
 
 ## 1. How to use it
 
--  ensure test_setup.agent.md file is copoed to .github/agents folder
+-  ensure test_setup.agent.md file is copied to .github/agents folder
 - select the agent from the coPIlot UI agent drop downlist. 
 
 ### 2. Trigger the agent
