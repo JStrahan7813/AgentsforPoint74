@@ -1,0 +1,14 @@
+---
+description: Playwright test setup and config — avoid overwriting; keep JSON valid
+globs: "**/agent-config.json,**/playwright.config.ts,**/tests/setup/**"
+alwaysApply: false
+---
+
+# Playwright test setup
+
+**Do not apply this rule if a Playwright test environment is already installed** (e.g. `package.json` includes `playwright` or `@playwright/test`, and `playwright.config.ts` or `playwright.config.js` exists). This rule is for initial setup only.
+
+When editing Playwright config or test setup files (and the rule applies):
+
+- **Do not overwrite existing files without checking.** Read first; only change when the user requests it or the task explicitly allows (e.g. "create only if missing").
+- **Keep JSON valid** in `agent-config.json` and any generated JSON (no trailing commas, correct quoting).
