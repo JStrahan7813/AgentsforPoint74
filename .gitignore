@@ -1,20 +1,13 @@
+# 1. Secret/Sensitive Files
+.env
+
+# 2. Heavy/Generated Folders (Dependencies & Reports)
+node_modules/
 allure-results/
 allure-report/
 playwright-report/
-node_modules/
-.env
-# Ignore everything except .github/agents and documentation directories
-/*
+test-results/
 
-# Keep this file
-!.gitignore
-
-# Only allow the agents subtree inside .github
-!.github/
-.github/*
-!.github/agents/
-!.github/agents/**
-
-# Allow documentation directory and all contents
-!documentation/
-!documentation/**
+# 3. System junk
+.DS_Store
+Thumbs.db

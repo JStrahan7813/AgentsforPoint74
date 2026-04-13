@@ -1,0 +1,16 @@
+  {
+  "mcpServers":{
+    "azure-devops": {
+      "command": "npx",
+      "args": ["-y", "@mcp-apps/azure-devops-mcp-server"],
+      "env": {
+        "AZURE_DEVOPS_ORG_URL": "https://dev.azure.com/Texthelp-Ltd",
+        "AZURE_DEVOPS_AUTH_METHOD": "azure-identity"
+      }
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-playwright"]
+    }
+  }
+}

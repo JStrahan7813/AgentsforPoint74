@@ -1,0 +1,39 @@
+{
+  "name": "agents-self-healing-tests",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:self-healing": "playwright test tests/self-healing --headed",
+    "appium:start": "powershell -ExecutionPolicy Bypass -File ./desktop/start-appium.ps1",
+    "desktop:rw:auto": "powershell -ExecutionPolicy Bypass -File ./desktop/start-appium.ps1 -RunSmoke",
+    "desktop:rw:all": "powershell -ExecutionPolicy Bypass -File ./desktop/start-appium.ps1 -RunSmoke",
+    "desktop:rw:smoke": "node ./desktop/readwrite-hybrid-smoke.mjs",
+    "test:rw:word-smoke": "playwright test tests/readwrite/specs/word/word-smoke.spec.ts --headed",
+    "test:rw:word-checkit": "playwright test tests/readwrite/specs/word/word-checkit.spec.ts --headed",
+    "test:rw:word-e2e": "playwright test tests/readwrite/specs/word/word-end-to-end.spec.ts --headed",
+    "test:rw:word-highlights": "playwright test tests/readwrite/specs/word/word-collect-highlights.spec.ts --headed",
+    "test:rw:chrome-smoke": "playwright test tests/readwrite/specs/chrome/chrome-smoke.spec.ts --headed",
+    "test:rw:edge-smoke": "playwright test tests/readwrite/specs/edge/edge-smoke.spec.ts --headed",
+    "test:rw:smoke-all": "npm run test:rw:word-smoke ; npm run test:rw:chrome-smoke ; npm run test:rw:edge-smoke",
+    "allure:generate": "allure generate ./allure-results --clean -o ./allure-report",
+    "allure:open": "allure open ./allure-report"
+  },
+  "dependencies": {
+    "@axe-core/webdriverjs": "^4.10.2",
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0",
+    "allure-commandline": "^2.34.1",
+    "allure-playwright": "^3.4.1",
+    "assert": "^2.1.0",
+    "playwright": "^1.58.2",
+    "typescript": "^5.9.2",
+    "webdriverio": "^9.19.2"
+  },
+  "devDependencies": {
+    "appium": "^2.19.0",
+    "appium-windows-driver": "^2.12.32"
+  }
+}

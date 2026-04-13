@@ -1,0 +1,8 @@
+{
+  "baseUrl": "https://practicetestautomation.com",
+  "baseUrls": {
+    "baseurlLogin": "https://practicetestautomation.com"
+  },
+  "testDir": "./tests",
+  "featureDir": "./features"
+}
